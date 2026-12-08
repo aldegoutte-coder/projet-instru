@@ -1,0 +1,4 @@
+paths:
+  cam_out:
+  cam:
+    source: rpiCamera
