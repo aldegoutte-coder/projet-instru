@@ -1,2 +1,3 @@
-# projet-instru
-Caméra instrumentée avec Raspberry Pi 5
+# Projet instrumental
+
+Caméra instrumentée avec Raspberry Pi 5.
